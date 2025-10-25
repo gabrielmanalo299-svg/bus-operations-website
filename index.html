@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Operations Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <img src="icon/comsync logo.png" alt="Comsync Logo" class="splash-logo">
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" style="display: none;">
+        <header id="intro">
+            <img src="icon/comsync logo.png" alt="Comsync Logo" class="logo">
+            <h1>Welcome to Bus Operations</h1>
+            <p>Explore our map and bus operations in the Philippines.</p>
+        </header>
+
+        <nav>
+            <button onclick="showSection('map')">Map</button>
+            <button onclick="showSection('bus')">Bus in Operation</button>
+        </nav>
+
+        <section id="map" class="section">
+            <h2>Map</h2>
+            <div id="map-container"></div>
+        </section>
+
+        <section id="bus" class="section">
+            <h2>Bus in Operation</h2>
+            <div class="bus-list">
+                <div class="bus">
+                    <h3>Bus 101</h3>
+                    <p>Plate Number: ABC-123</p>
+                    <p>Route: Manila to Cebu</p>
+                    <p>Status: On Time</p>
+                    <p>Speed: <span id="speed-101">80</span> km/h</p>
+                </div>
+                <div class="bus">
+                    <h3>Bus 202</h3>
+                    <p>Plate Number: DEF-456</p>
+                    <p>Route: Davao to Zamboanga</p>
+                    <p>Status: Delayed</p>
+                    <p>Speed: <span id="speed-202">65</span> km/h</p>
+                </div>
+                <div class="bus">
+                    <h3>Bus 303</h3>
+                    <p>Plate Number: GHI-789</p>
+                    <p>Route: Baguio to Manila</p>
+                    <p>Status: On Time</p>
+                    <p>Speed: <span id="speed-303">90</span> km/h</p>
+                </div>
+                <div class="bus">
+                    <h3>Bus 404</h3>
+                    <p>Plate Number: JKL-012</p>
+                    <p>Route: Cebu to Davao</p>
+                    <p>Status: On Time</p>
+                    <p>Speed: <span id="speed-404">75</span> km/h</p>
+                </div>
+                <div class="bus">
+                    <h3>Bus 505</h3>
+                    <p>Plate Number: MNO-345</p>
+                    <p>Route: Manila to Baguio</p>
+                    <p>Status: Delayed</p>
+                    <p>Speed: <span id="speed-505">55</span> km/h</p>
+                </div>
+                <div class="bus">
+                    <h3>Bus 606</h3>
+                    <p>Plate Number: PQR-678</p>
+                    <p>Route: Zamboanga to Manila</p>
+                    <p>Status: On Time</p>
+                    <p>Speed: <span id="speed-606">85</span> km/h</p>
+                </div>
+                <div class="bus">
+                    <h3>Bus 707</h3>
+                    <p>Plate Number: STU-901</p>
+                    <p>Route: Davao to Cebu</p>
+                    <p>Status: On Time</p>
+                    <p>Speed: <span id="speed-707">70</span> km/h</p>
+                </div>
+                <div class="bus">
+                    <h3>Bus 808</h3>
+                    <p>Plate Number: VWX-234</p>
+                    <p>Route: Baguio to Zamboanga</p>
+                    <p>Status: Delayed</p>
+                    <p>Speed: <span id="speed-808">60</span> km/h</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- Using OpenStreetMap as free alternative -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <!-- Leaflet Routing Machine for road following -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css" />
+    <script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+</body>
+</html>
